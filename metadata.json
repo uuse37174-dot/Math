@@ -1,0 +1,6 @@
+{
+  "name": "Advanced Geometry Learning Academy",
+  "description": "An interactive, visual level-by-level journey (Level 1 to 100) from basic 2D shapes to university-level differential and algebraic geometry, featuring live parameter visualizations and an AI Geometry Oracle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
